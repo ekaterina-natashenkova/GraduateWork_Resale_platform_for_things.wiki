@@ -70,7 +70,7 @@ mvn clean package
 # Запуск приложения
 java -jar target/ads-0.0.1-SNAPSHOT.jar
 ```
-## Документация API
+### Документация API
 После запуска приложения документация доступна по адресам:  
 >  Swagger UI: http://localhost:8080/swagger-ui.html  
 >  OpenAPI: http://localhost:8080/v3/api-docs
