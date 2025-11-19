@@ -75,6 +75,15 @@ java -jar target/ads-0.0.1-SNAPSHOT.jar
 >  Swagger UI: http://localhost:8080/swagger-ui.html  
 >  OpenAPI: http://localhost:8080/v3/api-docs
 
+### Доступ к приложению
+>  **Frontend:** http://localhost:3000/
+
+>  **Backend API:** http://localhost:8080/
+
+>  **Swagger UI:** http://localhost:8080/swagger-ui.html
+
+>  **Database:** localhost:5432
+
 ***
 **Автор**
 Наташенкова Екатерина (ekaterina-natashenkova)
