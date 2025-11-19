@@ -35,7 +35,7 @@ flowchart TD
 
 ***
 ### Диаграмма взаимодействия слоев приложения
-<img width="3714" height="2214" alt="Взаимодействие слоев" src="https://github.com/user-attachments/assets/a81adb08-a7ce-4e39-a68d-8b3f8e132134" />
+<img width="838" height="839" alt="Взаимодействие слоев приложения" src="https://github.com/user-attachments/assets/9fe2b1e0-b4b9-42d0-9d81-577f68d91be2" />
 
 ***
 ### Диаграмма вариантов использования (Use Case Diagram)
