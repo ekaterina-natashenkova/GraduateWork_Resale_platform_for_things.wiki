@@ -29,6 +29,13 @@
 >  - Добавление комментариев к объявлениям  
 >  - Редактирование и удаление собственных комментариев  
 
+### Архитектура проекта
+Проект следует принципам **чистой архитектуры** и **SOLID**:
+- **Слоистая архитектура** (Controller → Service → Repository)
+- **Разделение ответственности** между компонентами
+- **DTO-паттерн** для передачи данных между слоями
+- **JPA/Hibernate** для работы с базой данных
+
 ### Этапы разработки backend
 1. **Этап I**: Написание DTO и контроллеров на основе OpenAPI спецификации
 2. **Этап II**: Написание сущностей, репозиториев и мапперов
@@ -47,42 +54,6 @@
 | **API Documentation** | Swagger/OpenAPI 3 |
 | **Containerization**  | Docker            |
 | **API Testing**       | Postman           |
-
-### Архитектура проекта
-Проект следует принципам **чистой архитектуры** и **SOLID**:
-- **Слоистая архитектура** (Controller → Service → Repository)
-- **Разделение ответственности** между компонентами
-- **DTO-паттерн** для передачи данных между слоями
-- **JPA/Hibernate** для работы с базой данных
-
-### Предварительные требования
-- Java 17+
-- PostgreSQL 14+
-- Maven 3.6+
-- Docker (для фронтенда)
-
-### Запуск проекта
-```bash
-# Сборка проекта
-mvn clean package 
-(Maven -> Ads application -> Lifecycle -> clean -> package)
-
-# Запуск приложения
-java -jar target/ads-0.0.1-SNAPSHOT.jar
-```
-### Документация API
-После запуска приложения документация доступна по адресам:  
->  Swagger UI: http://localhost:8080/swagger-ui.html  
->  OpenAPI: http://localhost:8080/v3/api-docs
-
-### Доступ к приложению
->  **Frontend:** http://localhost:3000/
-
->  **Backend API:** http://localhost:8080/
-
->  **Swagger UI:** http://localhost:8080/swagger-ui.html
-
->  **Database:** localhost:5432
 
 ***
 **Автор**
