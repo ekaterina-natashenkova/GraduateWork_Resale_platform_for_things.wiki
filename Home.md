@@ -59,7 +59,7 @@
 ## Быстрые ссылки
 - [README.md](https://github.com/ekaterina-natashenkova/GraduateWork_Resale_platform_for_things#) - основная документация
 - [Project Board](https://github.com/users/ekaterina-natashenkova/projects/4/views/1) - доска задач и бэклог
-- [User Stories](https://github.com/ekaterina-natashenkova/GraduateWork_Resale_platform_for_things/issues) - все пользовательские истории
+- [User Stories](https://github.com/ekaterina-natashenkova/GraduateWork_Resale_platform_for_things/issues?q=is%3Aissue%20state%3Aclosed) - все пользовательские истории
 
 ## Документация
 - [Project Structure](https://github.com/ekaterina-natashenkova/GraduateWork_Resale_platform_for_things/wiki/Project%E2%80%90Structure) - структура проекта
